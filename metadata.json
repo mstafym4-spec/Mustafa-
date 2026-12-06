@@ -1,0 +1,6 @@
+{
+  "name": "مجالس بابل",
+  "description": "منصة تجمع بوسترات المجالس الحسينية والمناسبات لخدام أهل البيت عليهم السلام في محافظة بابل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

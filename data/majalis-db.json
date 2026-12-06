@@ -1,0 +1,105 @@
+{
+  "posters": [
+    {
+      "id": "seed-poster-1",
+      "title": "المسير الحسيني الموحد في قضاء الكفل",
+      "location": "قضاء الكفل - طريق النجف الأشرف",
+      "timeframe": "today",
+      "imageUrl": "/src/assets/images/poster_kifl_procession_1796566843064.jpg",
+      "authorName": "موكب أنصار الحسين (ع)",
+      "status": "approved",
+      "createdAt": "2026-12-06T14:01:42.765Z",
+      "reactions": {
+        "like": 18,
+        "majroorin": 34
+      },
+      "likedBy": [],
+      "majroorinBy": [],
+      "comments": [
+        {
+          "id": "seed-comment-1",
+          "posterId": "seed-poster-1",
+          "authorName": "أبو علي الحلي",
+          "text": "مأجورين ومثابين، نسألكم الدعاء في هذا المسير المبارك.",
+          "createdAt": "2026-12-06T14:12:42.765Z"
+        },
+        {
+          "id": "seed-comment-2",
+          "posterId": "seed-poster-1",
+          "authorName": "خادم الكفل",
+          "text": "بارك الله في جهود الخدمة والأخوة المنظمين.",
+          "createdAt": "2026-12-06T14:20:42.765Z"
+        }
+      ]
+    },
+    {
+      "id": "seed-poster-2",
+      "title": "المجلس المركزي الأسبوعي في رحاب الإمام القاسم",
+      "location": "ناحية القاسم - الصحن الشريف",
+      "timeframe": "week",
+      "imageUrl": "/src/assets/images/poster_qasim_memorial_1796566842315.jpg",
+      "authorName": "هيئة خدمة الإمام القاسم",
+      "status": "approved",
+      "createdAt": "2026-12-06T11:26:42.765Z",
+      "reactions": {
+        "like": 27,
+        "majroorin": 49
+      },
+      "likedBy": [],
+      "majroorinBy": [],
+      "comments": [
+        {
+          "id": "seed-comment-3",
+          "posterId": "seed-poster-2",
+          "authorName": "أبو زهراء البصيري",
+          "text": "الموعد الساعة الثامنة مساءً بعد صلاة العشاءين مباشرة.",
+          "createdAt": "2026-12-06T12:56:42.765Z"
+        }
+      ]
+    },
+    {
+      "id": "seed-poster-3",
+      "title": "ليالي الذكرى والعزاء في قضاء المحاويل",
+      "location": "قضاء المحاويل - الحسينية المركزية",
+      "timeframe": "upcoming",
+      "imageUrl": "/src/assets/images/poster_mahawil_gathering_1796566842415.jpg",
+      "authorName": "حسينية أهل البيت المركزية",
+      "status": "approved",
+      "createdAt": "2026-12-06T05:26:42.765Z",
+      "reactions": {
+        "like": 15,
+        "majroorin": 29
+      },
+      "likedBy": [],
+      "majroorinBy": [],
+      "comments": []
+    }
+  ],
+  "reports": [],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "افتتاح السرادق الموحد لخدمة الزائرين",
+      "location": "مركز الحلة - شارع 60 قرب مجسر الثورة",
+      "dateLabel": "اليوم · 4:00 عصراً",
+      "details": "دعوة عامة لخدام المواكب الحسينية لحضور الاجتماع التنسيقي وتوزيع البوسترات.",
+      "createdAt": "2026-12-06T12:26:42.765Z"
+    },
+    {
+      "id": "ann-2",
+      "title": "تنويه مواكب قضاء الكفل والمناذرة",
+      "location": "قضاء الكفل - الشارع العام",
+      "dateLabel": "الجمعة القادمة · 7:30 مساءً",
+      "details": "يرجى تثبيت مواعيد المجالس الليلية مبكراً لتنظيم التغطية الإعلامية الموحدة.",
+      "createdAt": "2026-12-06T09:26:42.765Z"
+    },
+    {
+      "id": "ann-3",
+      "title": "مجلس عزاء مركزي لخدام أهل البيت في الهاشمية",
+      "location": "قضاء الهاشمية - الجامع الكبير",
+      "dateLabel": "الأسبوع القادم · 8:00 مساءً",
+      "details": "بمشاركة نخبة من الخطباء والرواديد في محافظة بابل.",
+      "createdAt": "2026-12-06T02:26:42.765Z"
+    }
+  ]
+}
